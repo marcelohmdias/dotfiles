@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "plugin_id": "dotfiles.git-status",
+    "name": "Git status",
+    "version": "0.1.0",
+    "min_herdr_version": "0.8.0",
+    "description": "Show Git status in the Herdr footer",
+    "manifest_path": "/var/home/marcelohmdias/.dotfiles/dot-config/herdr/plugins/git-status/herdr-plugin.toml",
+    "plugin_root": "/var/home/marcelohmdias/.dotfiles/dot-config/herdr/plugins/git-status",
+    "enabled": true,
+    "platforms": [
+      "linux",
+      "macos"
+    ],
+    "source": {
+      "kind": "local"
+    }
+  },
+  {
+    "plugin_id": "dotfiles.sesh-picker",
+    "name": "Sesh workspace picker",
+    "version": "0.1.0",
+    "min_herdr_version": "0.8.0",
+    "description": "Browse and connect to Sesh sessions from Herdr",
+    "manifest_path": "/var/home/marcelohmdias/.dotfiles/dot-config/herdr/plugins/sesh-picker/herdr-plugin.toml",
+    "plugin_root": "/var/home/marcelohmdias/.dotfiles/dot-config/herdr/plugins/sesh-picker",
+    "enabled": true,
+    "platforms": [
+      "linux",
+      "macos"
+    ],
+    "actions": [
+      {
+        "id": "open-picker",
+        "title": "Open Sesh picker",
+        "contexts": [
+          "workspace"
+        ],
+        "command": [
+          "sh",
+          "open-picker.sh"
+        ]
+      }
+    ],
+    "panes": [
+      {
+        "id": "picker",
+        "title": "Sesh picker",
+        "placement": "popup",
+        "width": "80%",
+        "height": "80%",
+        "command": [
+          "sh",
+          "picker.sh"
+        ]
+      }
+    ],
+    "source": {
+      "kind": "local"
+    }
+  }
+]

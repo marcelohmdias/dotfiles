@@ -75,6 +75,12 @@ type = "pane"
 command = "yazi"
 description = "yazi"
 
+[[keys.command]]
+key = "prefix+k"
+type = "plugin_action"
+command = "dotfiles.sesh-picker.open-picker"
+description = "Open Sesh workspace picker"
+
 [theme]
 name = "catppuccin"
 auto_switch = false
@@ -102,7 +108,7 @@ peach = "#ef9f76"
 accent = "#8caaee"
 confirm_close = true
 hide_tab_bar_when_single_tab = false
-pane_borders = true
+pane_borders = "auto"
 pane_gaps = true
 prompt_new_tab_name = false
 show_agent_labels_on_pane_borders = false
@@ -112,7 +118,7 @@ sidebar_min_width = 30
 sidebar_width = 40
 tab_bar_position = "bottom"
 tab_bar_right = [
-  { type = "command", command = "~/.config/herdr/scripts/git-status.sh", interval_seconds = 5, timeout_seconds = 1 },
+  { type = "command", command = "~/.config/herdr/plugins/git-status/status.sh", interval_seconds = 3, timeout_seconds = 1 },
   { type = "datetime", format = "󰸗  %a, %b %d, %Y" },
   { type = "datetime", format = "󰅐 %H:%M" }
 ]
