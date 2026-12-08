@@ -1,11 +1,48 @@
 [bootstrap.packages]
+"brew:btop" = { os = "macos" }
 "brew:cava" = "latest"
 "brew:cmatrix" = "latest"
 "brew:curl" = "latest"
 "brew:fish" = "latest"
 "brew:git" = "latest"
 "brew:inxi" = "latest"
-"brew:poppler" = "latest"
+"brew:sesh" = "latest"
 "brew:sevenzip" = "latest"
-"brew:stow" = "latest"
 "brew:tig" = "latest"
+"flatpak-user:app.zen_browser.zen" = { os = "linux" }
+"flatpak-user:com.bitwarden.desktop" = { os = "linux" }
+"flatpak-user:com.discordapp.Discord" = { os = "linux" }
+"flatpak-user:com.github.marktext.marktext" = { os = "linux" }
+"flatpak-user:com.github.tchx84.Flatseal" = { os = "linux" }
+"flatpak-user:com.google.Chrome" = { os = "linux" }
+"flatpak-user:com.heroicgameslauncher.hgl" = { os = "linux" }
+"flatpak-user:com.obsproject.Studio" = { os = "linux" }
+"flatpak-user:com.rafaelmardojai.Blanket" = { os = "linux" }
+"flatpak-user:com.ranfdev.DistroShelf" = { os = "linux" }
+"flatpak-user:com.spotify.Client" = { os = "linux" }
+"flatpak-user:com.valvesoftware.Steam" = { os = "linux" }
+"flatpak-user:com.vintagetechie.CosmicExtAppletTempest" = { os = "linux" }
+"flatpak-user:com.vysp3r.ProtonPlus" = { os = "linux" }
+"flatpak-user:dev.DBrox.CosmicPrivacyIndicator" = { os = "linux" }
+"flatpak-user:dev.cappsy.CosmicExtAppletLogoMenu" = { os = "linux" }
+"flatpak-user:dev.daenu.CosmicExtAppletLowkeyWorkspaces" = { os = "linux" }
+"flatpak-user:io.dbeaver.DBeaverCommunity" = { os = "linux" }
+"flatpak-user:io.ente.auth" = { os = "linux" }
+"flatpak-user:io.github.TopiCsarno.YapCap" = { os = "linux" }
+"flatpak-user:io.github.cosmic_utils.minimon-applet" = { os = "linux" }
+"flatpak-user:io.github.flattool.Warehouse" = { os = "linux" }
+"flatpak-user:io.github.jiricepelka.CosmicExtIsland" = { os = "linux" }
+"flatpak-user:io.github.marcelogomes90.cosmic-ext-applet-status-hub" = { os = "linux" }
+"flatpak-user:io.github.radiolamp.mangojuice" = { os = "linux" }
+"flatpak-user:io.github.sigmasd.stimulator" = { os = "linux" }
+"flatpak-user:io.podman_desktop.PodmanDesktop" = { os = "linux" }
+"flatpak-user:it.mijorus.gearlever" = { os = "linux" }
+"flatpak-user:net.lutris.Lutris" = { os = "linux" }
+"flatpak-user:org.gnome.Loupe" = { os = "linux" }
+"flatpak-user:org.gnome.meld" = { os = "linux" }
+"flatpak-user:org.localsend.localsend_app" = { os = "linux" }
+"flatpak-user:org.onlyoffice.desktopeditors" = { os = "linux" }
+"flatpak-user:org.speedcrunch.SpeedCrunch" = { os = "linux" }
+"flatpak-user:org.videolan.VLC" = { os = "linux" }
+"flatpak-user:page.codeberg.libre_menu_editor.LibreMenuEditor" = { os = "linux" }
+"flatpak-user:us.zoom.Zoom" = { os = "linux" }
