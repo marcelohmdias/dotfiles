@@ -1,12 +1,16 @@
+set -gx ATUIN_CONFIG_DIR $HOME/.config/atuin
+
 set -gx ATUIN_NOBIND true
 
 set -gx BAT_THEME Catppuccin-frappe
 
 set -Ux BUN_CONFIG_FORCE_IPV4 1
 
+set -gx DISABLE_TELEMETRY 1
+
 set -gx EDITOR nvim
 
-set -gx EZA_PARAMS --git --icons --group --group-directories-first --time-style=long-iso --color-scale=all
+set -gx EZA_PARAMS --git --icons --group --group-directories-first --time-style=long-iso --color=always --color-scale=all
 
 set -gx FORCE_COLOR true
 
@@ -65,6 +69,8 @@ set -gx GLAMOUR_STYLE $HOME/.config/glamour/frappe.json
 set -gx GO_DIR $HOME/.go
 
 set -gx GOPATH $GO_DIR
+
+set -gx HERDR_AGENT "opencode ai-memory run opencode2"
 
 set -gx HOMEBREW_NO_AUTO_UPDATE 1
 
