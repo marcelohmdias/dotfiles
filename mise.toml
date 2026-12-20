@@ -1,0 +1,37 @@
+[dotfiles]
+"~/.config/atuin" = "dot-config/atuin"
+"~/.config/bat" = "dot-config/bat"
+"~/.config/bottom" = "dot-config/bottom"
+"~/.config/btop" = "dot-config/btop"
+"~/.config/cliamp" = "dot-config/cliamp"
+"~/.config/delta" = "dot-config/delta"
+"~/.config/direnv" = "dot-config/direnv"
+"~/.config/eza" = "dot-config/eza"
+"~/.config/fastfetch" = "dot-config/fastfetch"
+"~/.config/fd" = "dot-config/fd"
+"~/.config/fish" = "dot-config/fish"
+"~/.config/gh" = "dot-config/gh"
+"~/.config/gh-dash" = "dot-config/gh-dash"
+"~/.config/ghostty" = "dot-config/ghostty"
+"~/.config/git" = "dot-config/git"
+"~/.config/glamour" = "dot-config/glamour"
+"~/.config/glow" = "dot-config/glow"
+"~/.config/herdr" = "dot-config/herdr"
+"~/.config/heroic" = { source = "dot-config/heroic", variants = [{ os = "linux" }] }
+"~/.config/hunk" = "dot-config/hunk"
+"~/.config/lazygit" = "dot-config/lazygit"
+"~/.config/MangoHud" = { source = "dot-config/mangohud", mode = "copy", variants = [{ os = "linux" }] }
+"~/.config/mise" = "dot-config/mise"
+"~/.config/npm" = { source = "dot-config/npm", mode = "copy"}
+"~/.config/nvim" = "dot-config/nvim"
+"~/.config/opencode" = "dot-config/opencode"
+"~/.config/rtk" = "dot-config/rtk"
+"~/.config/sesh" = "dot-config/sesh"
+"~/.config/starship" = "dot-config/starship"
+"~/.config/television" = "dot-config/television"
+"~/.config/tmux" = "dot-config/tmux"
+"~/.config/vicinae" = { source = "dot-config/vicinae", variants = [{ os = "linux" }] }
+"~/.config/yazi" = "dot-config/yazi"
+"~/.config/zed" = "dot-config/zed"
+
+
