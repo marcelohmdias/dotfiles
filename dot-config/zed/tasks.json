@@ -1,0 +1,111 @@
+[
+  {
+    "label": " bottom",
+    "command": "btm 2> /dev/null",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "reveal_target": "center",
+    "hide": "always",
+  },
+
+  {
+    "label": " btop",
+    "command": "btop 2> /dev/null",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "reveal_target": "center",
+    "hide": "always",
+  },
+
+  {
+    "label": " gh dash",
+    "command": "gh dash",
+    "hide": "always",
+    "allow_concurrent_runs": true,
+    "use_new_terminal": true,
+  },
+
+  {
+    "label": "󰳆 herdr",
+    "command": "herdr",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "reveal_target": "center",
+    "hide": "always",
+  },
+
+  {
+    "label": "󰊢 hunk",
+    "command": "hunk diff",
+    "hide": "always",
+    "allow_concurrent_runs": true,
+    "use_new_terminal": true,
+  },
+
+  {
+    "label": "󰡨 lazydocker",
+    "command": "lazydocker -p \"$ZED_WORKTREE_ROOT\"",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "reveal_target": "center",
+    "hide": "always",
+  },
+
+  {
+    "label": "󰊢 lazygit",
+    "command": "lazygit",
+    "hide": "always",
+    "allow_concurrent_runs": true,
+    "use_new_terminal": true,
+  },
+
+  {
+    "label": "󰡨 lfk",
+    "command": "lfk",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "reveal_target": "center",
+    "hide": "always",
+  },
+
+  {
+    "label": " neovim",
+    "command": "nvim",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "reveal_target": "center",
+    "hide": "always",
+  },
+
+  {
+    "label": "󰊢 tig",
+    "command": "tig",
+    "hide": "always",
+    "allow_concurrent_runs": true,
+    "use_new_terminal": true,
+  },
+
+  {
+    "label": "󰟴 television",
+    "command": "zed \"$(tv files)\"",
+    "hide": "always",
+    "allow_concurrent_runs": true,
+    "use_new_terminal": true,
+  },
+
+  {
+    "label": "󰇥 yazi",
+    "command": "yazi",
+    "hide": "always",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "reveal_target": "center",
+  },
+]

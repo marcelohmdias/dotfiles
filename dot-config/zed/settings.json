@@ -1,0 +1,284 @@
+// ░▀▀█░█▀▀░█▀▄░
+// ░▄▀░░█▀▀░█░█░
+// ░▀▀▀░▀▀▀░▀▀░░
+//
+// High performance editor
+// https://github.com/zed-industries/zed
+
+// Zed settings
+{
+  // Profile config
+  "profiles": {
+    "personal": {
+      "base": "user",
+      "settings": {
+        "agent": {
+          "terminal_init_command": "opencode",
+        },
+      },
+    },
+    "working": {
+      "base": "user",
+      "settings": {
+        "agent": {
+          "terminal_init_command": "claude",
+        },
+      },
+    },
+  },
+
+  // Vim Mode Config
+  "vim": {
+    "show_edit_predictions_in_normal_mode": true,
+    "toggle_relative_line_numbers": true,
+    "use_regex_search": true,
+    "use_smartcase_find": true,
+    "use_system_clipboard": "always",
+  },
+  "vim_mode": true,
+  "which_key": {
+    "delay_ms": 50,
+    "enabled": true,
+  },
+
+  // Agent Config
+  "agent": {
+    "dock": "left",
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "agent_servers": {
+    "opencode": { "type": "registry" },
+  },
+
+  // Editor Config
+  "buffer_line_height": "standard",
+  "code_lens": "menu",
+  "colorize_brackets": false,
+  "completion_menu_item_kind": "symbol",
+  "completion_detail_alignment": "right",
+  "current_line_highlight": "all",
+  "diff_view_style": "split",
+  "drag_and_drop_selection": {
+    "enabled": false,
+  },
+  "edit_predictions": {
+    "mode": "subtle",
+    "provider": "copilot",
+  },
+  "ensure_final_newline_on_save": true,
+  "file_finder": {
+    "file_icons": true,
+    "modal_max_width": "large",
+  },
+  "format_on_save": "on",
+  "git": {
+    "git_gutter": "tracked_files",
+    "gutter_debounce": 500,
+    "inline_blame": { "enabled": true },
+  },
+  "hover_popover_enabled": false,
+  "horizontal_scroll_margin": 1,
+  "indent_guides": {
+    "enabled": true,
+    "background_coloring": "disabled",
+    "coloring": "fixed",
+  },
+  "inlay_hints": {
+    "enabled": true,
+    "show_type_hints": true,
+    "show_parameter_hints": false,
+    "show_other_hints": true,
+  },
+  "jsx_tag_auto_close": {
+    "enabled": true,
+  },
+  "lsp_document_colors": "inlay",
+  "minimap": {
+    "current_line_highlight": "all",
+    "display_in": "active_editor",
+    "max_width_columns": 100,
+    "show": "always",
+    "thumb": "hover",
+    "thumb_border": "none",
+  },
+  "preferred_line_length": 100,
+  "relative_line_numbers": "enabled",
+  "remove_trailing_whitespace_on_save": true,
+  "restore_on_startup": "last_session",
+  "scroll_beyond_last_line": "off",
+  "session": {
+    "restore_unsaved_buffers": true,
+  },
+  "show_completions_on_input": true,
+  "soft_wrap": "bounded",
+  "tab_size": 2,
+  "vertical_scroll_margin": 1,
+  "when_closing_with_no_tabs": "keep_window_open",
+
+  // Panels Config
+  "collaboration_panel": {
+    "dock": "right",
+  },
+  "git_panel": {
+    "dock": "right",
+    "tree_view": true,
+  },
+  "outline_panel": {
+    "button": false,
+    "dock": "right",
+    "scrollbar": {
+      "show": "never",
+    },
+  },
+  "project_panel": {
+    "auto_fold_dirs": true,
+    "auto_reveal_entries": true,
+    "button": true,
+    "diagnostic_badges": true,
+    "dock": "right",
+    "entry_spacing": "comfortable",
+    "file_icons": true,
+    "folder_icons": true,
+    "git_status": true,
+    "git_status_indicator": true,
+    "show_diagnostics": "all",
+    "sticky_scroll": true,
+    "scrollbar": {
+      "show": "never",
+    },
+  },
+
+  // UI Config
+  "buffer_font_family": "Maple Mono NF",
+  "buffer_font_features": {
+    "calt": true,
+    "cv01": true,
+    "cv02": true,
+    "cv03": true,
+    "cv38": true,
+    "ss03": true,
+    "ss05": true,
+    "ss06": true,
+    "ss07": true,
+    "ss08": true,
+    "ss09": true,
+    "ss10": true,
+    "ss11": true,
+    "zero": true,
+  },
+  "icon_theme": "Catppuccin Frappé",
+  "status_bar": {
+    "active_encoding_button": "enabled",
+    "experimental.show": true,
+    "line_endings_button": true,
+    "show_active_file": true,
+  },
+  "tabs": {
+    "activate_on_close": "left_neighbour",
+    "file_icons": true,
+    "git_status": true,
+    "show_close_button": "hover",
+    "show_diagnostics": "errors",
+  },
+  "terminal": {
+    "alternate_scroll": "on",
+    "bell": "system",
+    "copy_on_select": true,
+    "env": {
+      "EDITOR": "zed --wait",
+      "VISUAL": "zed --wait",
+      "ZED_TERM": "true",
+    },
+    "detect_venv": "off",
+    "font_family": "Maple Mono NF",
+    "line_height": "standard",
+    "scrollbar": {
+      "show": "never",
+    },
+    "working_directory": "current_project_directory",
+  },
+  "theme": "Catppuccin Frappé (blue)",
+  "theme_overrides": {
+    "Catppuccin Frappé (blue)": {
+      "editor.active_line.background": "#414559",
+
+      "players": [
+        {
+          "cursor": "#b5bfe2",
+        },
+      ],
+
+      "syntax": {
+        "comment": {
+          "font_style": "italic",
+        },
+        "comment.doc": {
+          "font_style": "italic",
+        },
+      },
+
+      "tab.inactive_background": "#232634",
+
+      "terminal.background": "#303446",
+      "terminal.foreground": "#c6d0f5",
+      "terminal.bright_foreground": "#fefefe",
+
+      "terminal.ansi.black": "#282828",
+      "terminal.ansi.bright_black": "#5e6578",
+
+      "terminal.ansi.red": "#bd736e",
+      "terminal.ansi.bright_red": "#d6a8a6",
+
+      "terminal.ansi.green": "#66b373",
+      "terminal.ansi.bright_green": "#a5d4a7",
+
+      "terminal.ansi.yellow": "#e2b419",
+      "terminal.ansi.bright_yellow": "#faec94",
+
+      "terminal.ansi.blue": "#5689bc",
+      "terminal.ansi.bright_blue": "#68bce7",
+
+      "terminal.ansi.magenta": "#ac72a9",
+      "terminal.ansi.bright_magenta": "#ca9ee6",
+
+      "terminal.ansi.cyan": "#8cb0b8",
+      "terminal.ansi.bright_cyan": "#a9d4d6",
+
+      "terminal.ansi.white": "#dadfe1",
+      "terminal.ansi.bright_white": "#fefefe",
+    },
+  },
+  "toolbar": {
+    "breadcrumbs": true,
+  },
+  "ui_font_family": "Maple Mono NF",
+
+  // Language Config
+  "languages": {
+    "TypeScript": {
+      "code_actions_on_format": {
+        "source.fixAll.eslint": true,
+      },
+    },
+    "TSX": {
+      "code_actions_on_format": {
+        "source.fixAll.eslint": true,
+      },
+    },
+    "JavaScript": {
+      "code_actions_on_format": {
+        "source.fixAll.eslint": true,
+      },
+    },
+  },
+  "lsp": {
+    "eslint": {
+      "settings": {
+        "workingDirectory": {
+          "mode": "auto",
+        },
+      },
+    },
+  },
+}

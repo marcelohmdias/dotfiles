@@ -45,7 +45,7 @@
 
 ## which search mode to use
 ## possible values: prefix, fulltext, fuzzy, skim
-# search_mode = "fuzzy"
+search_mode = "daemon-fuzzy"
 
 ## which filter mode to use by default
 ## possible values: "global", "host", "session", "directory", "workspace"
@@ -188,10 +188,13 @@ common_subcommands = [
   "composer",
   "dnf",
   "docker",
+  "flatpak",
   "git",
   "go",
+  "herdr",
   "ip",
   "kubectl",
+  "mise",
   "nix",
   "nmcli",
   "npm",
@@ -200,6 +203,7 @@ common_subcommands = [
   "pnpm",
   "podman",
   "port",
+  "rpm-ostree",
   "systemctl",
   "tmux",
   "yarn",
@@ -216,12 +220,6 @@ ignored_commands = ["cd", "ls", "vi", "z"]
 # Defaults to true. If disabled, using the up/down key won't exit the TUI when scrolled past the first/last entry.
 # scroll_exits = true
 
-[sync]
-# Enable sync v2 by default
-# This ensures that sync v2 is enabled for new installs only
-# In a later release it will become the default across the board
-records = true
-
 [preview]
 ## which preview strategy to use to calculate the preview height (respects max_preview_height).
 ## possible values: auto, static
@@ -232,7 +230,8 @@ records = true
 
 [daemon]
 ## Enables using the daemon to sync. Requires the daemon to be running in the background. Start it with `atuin daemon`
-# enabled = false
+enabled = true
+autostart = true
 
 ## How often the daemon should sync in seconds
 # sync_frequency = 300

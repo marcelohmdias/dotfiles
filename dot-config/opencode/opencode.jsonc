@@ -1,62 +1,93 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "autoupdate": "notify",
+  "update": "notify",
   "instructions": [
     "~/.config/opencode/rules/*.md"
   ],
-  "plugin": [
-    "@franlol/opencode-md-table-formatter",
-    "@mohak34/opencode-notifier",
+  "plugins": [
+    "./herdr-tui-session.js",
+    "./plugins/ai-memory-opencode2.ts",
+    "./plugins/md-table-formatter",
+    "./plugins/caveman/plugin.js",
+    "./plugins/rtk.ts",
+    "@dietrichgebert/ponytail",
+    "github:psygreg/prompt-blocker",
     "context-mode"
   ],
   "mcp": {
-    "browsermcp": {
-      "type": "local",
-      "command": [
-        "bunx",
-        "--bun",
-        "@browsermcp/mcp@latest"
-      ],
-      "enabled": false
-    },
-    "codegraph": {
-      "type": "local",
-      "command": [
-        "codegraph",
-        "serve",
-        "--mcp"
-      ],
-      "enabled": true
-    },
-    "context7": {
-      "type": "remote",
-      "url": "https://mcp.context7.com/mcp",
-      "headers": {
-        "CONTEXT7_API_KEY": "{env:CONTEXT7_API_KEY}"
+    "servers": {
+      "ai-memory": {
+        "type": "remote",
+        "url": "http://127.0.0.1:49376/mcp",
+        "oauth": false,
+        "disabled": false
       },
-      "enabled": true
-    },
-    "figma": {
-      "type": "remote",
-      "url": "https://mcp.figma.com/mcp",
-      "enabled": false
-    },
-    "github": {
-      "type": "remote",
-      "url": "https://api.githubcopilot.com/mcp/",
-      "headers": {
-        "Authorization": "Bearer {env:GITHUB_MCP_API_KEY}"
+      "browsermcp": {
+        "type": "local",
+        "command": [
+          "bunx",
+          "--bun",
+          "@browsermcp/mcp@latest"
+        ],
+        "disabled": true
       },
-      "enabled": false
-    },
-    "playwright": {
-      "type": "local",
-      "command": [
-        "bunx",
-        "--bun",
-        "@playwright/mcp@latest"
-      ],
-      "enabled": false
+      "codegraph": {
+        "type": "local",
+        "command": [
+          "codegraph",
+          "serve",
+          "--mcp"
+        ],
+        "disabled": false
+      },
+      "context7": {
+        "type": "remote",
+        "url": "https://mcp.context7.com/mcp",
+        "headers": {
+          "CONTEXT7_API_KEY": "{env:CONTEXT7_API_KEY}"
+        },
+        "disabled": false
+      },
+      "context-mode": {
+        "type": "local",
+        "command": [
+          "/home/marcelohmdias/.local/share/mise/installs/node/lts/bin/node",
+          "/home/marcelohmdias/.local/share/mise/installs/npm-context-mode/latest/node_modules/context-mode/server.mjs",
+          "--agent",
+          "opencode"
+        ],
+        "disabled": false
+      },
+      "figma": {
+        "type": "remote",
+        "url": "https://mcp.figma.com/mcp",
+        "disabled": true
+      },
+      "github": {
+        "type": "remote",
+        "url": "https://api.githubcopilot.com/mcp/",
+        "headers": {
+          "Authorization": "Bearer {env:GITHUB_MCP_API_KEY}"
+        },
+        "disabled": true
+      },
+      "playwright": {
+        "type": "local",
+        "command": [
+          "bunx",
+          "--bun",
+          "@playwright/mcp@latest"
+        ],
+        "disabled": true
+      },
+      "zennotes": {
+        "type": "local",
+        "command": [
+          "/home/marcelohmdias/.local/bin/zn",
+          "mcp"
+        ],
+        "disabled": false
+      }
     }
   },
   "shell": "fish"

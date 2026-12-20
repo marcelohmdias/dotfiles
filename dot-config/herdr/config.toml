@@ -81,6 +81,11 @@ type = "plugin_action"
 command = "dotfiles.sesh-picker.open-picker"
 description = "Open Sesh workspace picker"
 
+[[keys.command]]
+key = "prefix+q"
+type = "shell"
+command = "herdr server stop"
+
 [theme]
 name = "catppuccin"
 auto_switch = false

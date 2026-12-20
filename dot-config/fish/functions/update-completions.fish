@@ -1,6 +1,6 @@
 function update-completions --description "Regenerate tool completions after updates"
     set -l completion_dir $__fish_config_dir/completions
-    set -l tools ai-memory atuin aube bob bun deno gh hex just koji lfk ocr opencode rustup sesh starship tv usage
+    set -l tools ai-memory atuin aube bob bun deno gh hex just koji lfk ocr opencode rustup sesh starship tv usage zn
     set -l updated 0
 
     mkdir -p $completion_dir
@@ -45,6 +45,8 @@ function update-completions --description "Regenerate tool completions after upd
                     tv completions fish > $completion_dir/tv.fish
                 case usage
                     usage --completions fish > $completion_dir/usage.fish
+                case zn
+                    zn completion fish > $completion_dir/zn.fish
             end
             set updated (math $updated + 1)
             echo "done"

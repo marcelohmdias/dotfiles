@@ -1,0 +1,87 @@
+[
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-space": "editor::ShowCompletions",
+      "alt-j": "editor::DuplicateLineDown",
+      "alt-k": "editor::DuplicateLineUp",
+      "cmd-j": "editor::DuplicateLineDown",
+      "cmd-k": "editor::DuplicateLineUp",
+    },
+    "unbind": {
+      "ctrl-alt-h": "editor::DeleteToPreviousSubwordStart",
+      "ctrl-space": "editor::ShowSignatureHelp",
+    },
+  },
+
+  {
+    "context": "Editor && VimControl && !VimWaiting && !menu",
+    "bindings": {
+      "ctrl-s": "workspace::Save",
+
+      // Buffer
+      "shift-h": "pane::ActivatePreviousItem",
+      "shift-l": "pane::ActivateNextItem",
+      "space b d": "pane::CloseActiveItem",
+
+      // Code commands
+      "space c a": "editor::ToggleCodeActions",
+      "space c f": "editor::Format",
+      "space c i": "editor::OrganizeImports",
+      "space c r": "editor::Rename",
+      "space c s": "outline::Toggle",
+
+      // Code references
+      "shift-k": "editor::Hover",
+      "shift-s": "editor::ShowSignatureHelp",
+
+      // Go to commands
+      "g l": "go_to_line::Toggle",
+      // "g r": "editor::FindAllReferences",
+      "g x": "editor::GoToDiagnostic",
+
+      // Search
+      "space space": "file_finder::Toggle",
+      "space s b": "buffer_search::Deploy",
+      "space s f": ["task::Spawn", { "task_name": "󰟴 television", "reveal_target": "center" }],
+      "space s g": "pane::DeploySearch",
+      "space s w": "projects::OpenRecent",
+
+      // UI
+      "space u g": "editor::ToggleGitBlameInline",
+    },
+  },
+
+  {
+    "context": "Editor && vim_mode == insert && !menu",
+    "bindings": {
+      "j j": "vim::NormalBefore",
+      "j k": "vim::NormalBefore",
+      "ctrl-s": ["action::Sequence", ["workspace::Save", "vim::NormalBefore"]],
+    },
+  },
+
+  {
+    "context": "Workspace",
+    "bindings": {
+      "space a t": "agent::NewTerminalThread",
+      "space e": "project_panel::Toggle",
+      "space g f": "git_panel::Toggle",
+      "space t t": "workspace::ToggleBottomDock",
+      "space g d": ["task::Spawn", { "task_name": "󰊢 hunk", "reveal_target": "center" }],
+      "space g g": ["task::Spawn", { "task_name": "󰊢 lazygit", "reveal_target": "center" }],
+      "space g p": ["task::Spawn", { "task_name": " gh dash", "reveal_target": "center" }],
+      "space g t": ["task::Spawn", { "task_name": "󰊢 tig", "reveal_target": "center" }],
+    },
+  },
+
+  {
+    "context": "Dock || Terminal || Editor",
+    "bindings": {
+      "ctrl-h": "workspace::ActivatePaneLeft",
+      "ctrl-j": "workspace::ActivatePaneDown",
+      "ctrl-k": "workspace::ActivatePaneUp",
+      "ctrl-l": "workspace::ActivatePaneRight",
+    },
+  },
+]

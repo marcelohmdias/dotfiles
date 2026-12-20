@@ -1,0 +1,34 @@
+{
+  "theme": {
+    "name": "catppuccin-frappe-blue",
+    "mode": "dark"
+  },
+  "plugins": [
+    "./herdr-opencode"
+  ],
+  "session": {
+    "sidebar": "auto",
+    "thinking": "hide",
+    "markdown": "rendered",
+    "grouping": "auto",
+    "verbosity": "low",
+    "image_preview": true
+  },
+  "tabs": {
+    "mode": "auto",
+    "layout": "vertical",
+    "indicators": "status"
+  },
+  "diffs": {
+    "view": "auto",
+    "single": false
+  },
+  "scroll": {
+    "acceleration": true
+  },
+  "attention": {
+    "notifications": true,
+    "sound": true
+  }
+}
+

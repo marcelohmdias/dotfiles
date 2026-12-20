@@ -1,6 +1,9 @@
-context-mode/sessions/
+.caveman-active
+.caveman-mode-log.jsonl
+.caveman-opencode-ownership.json
+.ponytail-active
 node_modules
 package.json
 package-lock.json
 bun.lock
-
+service.json
